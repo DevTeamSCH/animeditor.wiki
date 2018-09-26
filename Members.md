@@ -2,4 +2,4 @@
 [@fabledpig](https://github.com/fabledpig)
 
 ### Developers
- > TODO
+[Bodor Máté](https://github.com/bmate711)
