@@ -3,5 +3,7 @@
 
 ### Developers
 [Bodor Máté](https://github.com/bmate711)
-[Chif gergő](https://github.com/chifgeri)
+
+[Chif Gergő](https://github.com/chifgeri)
+
 [Máhonfai Bálint](https://github.com/balint355)
