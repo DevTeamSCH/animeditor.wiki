@@ -1,5 +1,5 @@
 ### Project Leader
-[@fabledpig](https://github.com/fabledpig)
+[Lénárt Levente](https://github.com/fabledpig)
 
 ### Developers
 [Bodor Máté](https://github.com/bmate711)
