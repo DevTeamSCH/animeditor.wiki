@@ -8,4 +8,4 @@
 
 [Máhonfai Bálint](https://github.com/balint355)
 
-[Bodnár Zsombor](https://github.com/bodzsoaa)
+[Bodnár Zsombor](https://github.com/bodzso)
